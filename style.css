@@ -1,0 +1,13 @@
+body {
+  background-image: url("jaylee.png");
+  background-repeat: repeat;
+}
+
+h1 {
+    font-family: 'comic sans ms';
+    color: cyan
+}
+p{
+    font-family: 'comic sans ms';
+        color: greenyellow
+}
